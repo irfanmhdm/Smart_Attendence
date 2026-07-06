@@ -1,0 +1,8 @@
+.env
+
+uploads/*
+face_dataset/*
+face_embeddings/*
+
+__pycache__/
+*.pyc
