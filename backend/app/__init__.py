@@ -7,7 +7,7 @@ from app.models import *
 
 from app.routes.department_routes import department_bp
 from app.models.user import User
-
+from app.routes.subject_routes import subject_bp
 migrate = Migrate()
 
 
@@ -17,7 +17,9 @@ def create_app():
 
     db.init_app(app)
     migrate.init_app(app, db)
+
     app.register_blueprint(department_bp)
+    app.register_blueprint(subject_bp)
 
     @app.route("/")
     def home():
